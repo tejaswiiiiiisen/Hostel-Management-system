@@ -22,6 +22,12 @@ npm run dev
 
 Open the Vite URL (normally `http://localhost:5173`). The API health check is `http://localhost:5000/api/health`. Keep the dev terminal running.
 
+## GitHub Pages deployment
+
+Pushing to `main` builds the Vite client and deploys it to GitHub Pages. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The published site is `https://tejaswiiiiiisen.github.io/Hostel-mangemet-system/`.
+
+GitHub Pages hosts only the frontend. To sign in and load live records, deploy the Express API and MongoDB separately, then add a `VITE_API_URL` repository Actions variable containing the API base URL ending in `/api`. The current default API URL is for local development.
+
 ## Demo accounts
 
 All seeded demo accounts use `Hostel@123`: `warden@hostel.test`, `staff1@hostel.test` through `staff3@hostel.test`, and `student1@hostel.test` through `student15@hostel.test`.
